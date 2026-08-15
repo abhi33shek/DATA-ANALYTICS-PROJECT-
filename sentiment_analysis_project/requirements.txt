@@ -1,0 +1,8 @@
+pandas
+nltk
+textblob
+vaderSentiment
+nrclex
+matplotlib
+seaborn
+wordcloud
